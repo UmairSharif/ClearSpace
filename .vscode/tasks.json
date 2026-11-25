@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./ClearSpace/Resources/Assets.xcassets/AccentColor.colorset/public/fonts/fa-solid-600.ttf"],
+      "args": ["./ClearSpace/Resources/Assets.xcassets/AccentColor.colorset/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
